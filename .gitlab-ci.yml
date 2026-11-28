@@ -6,8 +6,8 @@ stages:
 variables:
   PYTHONUNBUFFERED: "true"
   JVMCI_VERSION_CHECK: ignore
-  GRAALEE_VERSION: oracle-graalvm-ea-jdk-25i6-25.0.4.1.1-ea.01
-  JAVA_VERSION: temurin-25.0.5+8.0.LTS
+  GRAALEE_VERSION: oracle-graalvm-ea-jdk-25i7-25.0.5.1-ea.01
+  JAVA_VERSION: temurin-25.0.5+100000002.0.LTS
 
 .shared-scripts:
   download-binaries: &DOWNLOAD_BINARIES |
