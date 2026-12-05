@@ -30,6 +30,7 @@ public abstract class IntegerPrims {
   @Primitive(className = "Integer", primitive = "atRandom")
   public abstract static class RandomPrim extends UnaryExpressionNode {
     @Specialization
+    @TruffleBoundary
     public static final long doLong(final long receiver) {
       return (long) (receiver * Math.random());
     }
