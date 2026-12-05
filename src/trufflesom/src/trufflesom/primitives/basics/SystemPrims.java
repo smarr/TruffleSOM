@@ -233,6 +233,7 @@ public final class SystemPrims {
   @GenerateNodeFactory
   @Primitive(className = "System", primitive = "time")
   public abstract static class TimePrim extends UnaryExpressionNode {
+    @TruffleBoundary
     @Specialization
     public static final long doSObject(@SuppressWarnings("unused") final SObject receiver) {
       return System.currentTimeMillis() - startTime;
@@ -242,6 +243,7 @@ public final class SystemPrims {
   @GenerateNodeFactory
   @Primitive(className = "System", primitive = "ticks")
   public abstract static class TicksPrim extends UnaryExpressionNode {
+    @TruffleBoundary
     @Specialization
     public static final long doSObject(@SuppressWarnings("unused") final SObject receiver) {
       return System.nanoTime() / 1000L - startMicroTime;
