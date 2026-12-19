@@ -16,7 +16,7 @@ suite = {
             {
                 "name": "truffle",
                 "subdir": True,
-                "version": "b54fc59e13a72f17280f144c7f306e6430de9b7d",
+                "version": "6a9e372d6e8aaae43dc3b92b765042eb2a9498b0",
                 "urls": [{"url": "https://github.com/oracle/graal", "kind": "git"}],
             },
         ]
